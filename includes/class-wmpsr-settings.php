@@ -70,6 +70,13 @@ class WMPSR_Settings {
 		}
 
 		update_option( self::OPTION, $clean, false );
+
+		// Shipping rates already worked out for open carts are cached by
+		// WooCommerce; start a new cache version so the new rules apply on
+		// the next page load rather than after the cart next changes.
+		if ( class_exists( 'WC_Cache_Helper' ) ) {
+			WC_Cache_Helper::get_transient_version( 'shipping', true );
+		}
 	}
 
 	public static function get_role_choices() {

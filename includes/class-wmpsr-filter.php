@@ -12,6 +12,24 @@ class WMPSR_Filter {
 	public function __construct() {
 		add_filter( 'woocommerce_available_payment_gateways', array( $this, 'filter_gateways' ), 20 );
 		add_filter( 'woocommerce_package_rates', array( $this, 'filter_shipping_rates' ), 20, 2 );
+		add_filter( 'woocommerce_cart_shipping_packages', array( $this, 'add_roles_to_packages' ) );
+	}
+
+	/**
+	 * WooCommerce caches shipping rates per package in the customer's
+	 * session. Adding the visitor's roles to the package makes them part of
+	 * that cache key, so rates are worked out again when a customer's role
+	 * changes instead of showing the rates of their old role.
+	 */
+	public function add_roles_to_packages( $packages ) {
+
+		$roles = WMPSR_Settings::get_current_user_roles();
+
+		foreach ( $packages as $key => $package ) {
+			$packages[ $key ]['wmpsr_roles'] = $roles;
+		}
+
+		return $packages;
 	}
 
 	/**

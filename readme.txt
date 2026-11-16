@@ -1,10 +1,10 @@
-=== WMGRs Hide Payment & Shipping Methods by User Role for WooCommerce ===
+=== B2BM Hide Payment & Shipping Methods by User Role for WooCommerce ===
 Contributors: woomanagers
 Tags: hide payment methods, hide shipping methods, payment methods by user role, wholesale, b2b
 Requires at least: 5.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,7 +12,7 @@ Hide or disable WooCommerce payment methods and shipping methods by user role or
 
 == Description ==
 
-**[WMGRs Hide Payment & Shipping Methods by User Role for WooCommerce](https://woomanagers.com/extensions/payment-shipping-methods-by-role-for-woocommerce/)** lets you decide which payment methods and which shipping methods each customer group is offered at checkout. Hide a payment gateway or a shipping method from any user role, or from guests who are not logged in, and WooCommerce simply stops offering it to them.
+**[B2BM Hide Payment & Shipping Methods by User Role for WooCommerce](https://b2bmanagers.com/extensions/payment-shipping-methods-by-role-for-woocommerce/)**, by B2B Managers, lets you decide which payment methods and which shipping methods each customer group is offered at checkout. Hide a payment gateway or a shipping method from any user role, or from guests who are not logged in, and WooCommerce simply stops offering it to them.
 
 Different customers need a different checkout. Wholesale accounts on agreed terms should be able to pay by bank transfer or cheque, while retail customers pay by card. Cash on delivery is fine for repeat customers but risky for anonymous guests. Pallet freight is for trade buyers, not for someone ordering a single item. This plugin handles all of that from one settings screen, with no code and no rule builder to learn.
 
@@ -23,7 +23,7 @@ Go to **WooCommerce → Payment & Shipping by Role**. The screen lists:
 * Every payment method that is enabled in WooCommerce, with its gateway ID
 * Every shipping method in every shipping zone, including the "Locations not covered by your other zones" zone
 
-Next to each method, select the user roles it should be **hidden** from. Leave the list empty and the method stays visible to everyone. Save, and the rules apply to the cart and checkout straight away.
+Next to each method, select the user roles it should be **hidden** from. Leave the list empty and the method stays visible to everyone. Save, and the rules apply to the cart and checkout straight away, including for customers who already have items in their cart.
 
 That is the whole configuration: one matrix of methods and roles.
 
@@ -51,7 +51,7 @@ That is the whole configuration: one matrix of methods and roles.
 * Two WooCommerce filters and one database option. No custom tables, no scripts on the storefront, no external requests and no tracking
 * The admin area is left alone, so you can still pick any payment method when creating an order manually
 * Settings are saved with a nonce check and a capability check (manage_woocommerce), and every value is validated against the real list of roles
-* Deleting the plugin removes its option from the database
+* Deleting the plugin removes its option from the database, unless Payment & Shipping by Role Pro or the B2B Managers Suite still uses it
 
 = Common use cases =
 
@@ -74,35 +74,38 @@ That is the whole configuration: one matrix of methods and roles.
 
 Everything described on this page is included in this free plugin, with no limits on roles, payment methods or shipping methods.
 
-For stores that need more than role-based rules, [Payment & Shipping by Role Pro for WooCommerce](https://woomanagers.com/extensions/payment-shipping-by-role-pro-for-woocommerce/) is available from WooManagers. It adds:
+For stores that need more than role-based rules, [Payment & Shipping by Role Pro for WooCommerce](https://b2bmanagers.com/extensions/payment-shipping-by-role-pro-for-woocommerce/) is available from B2B Managers. It adds:
 
-* Conditions on the basket and the address, such as cart total, product category in the cart, country, or a named customer account
-* "Offered only here" rules, so a method appears only where you allow it
-* A surcharge or a discount on a payment method, for example a card fee or a bank transfer discount
+* Conditions on cart value, country and basket contents, for example card payments only above a set order value or no cash on delivery outside your country
+* Rules for named customer accounts
+* "Show only where the conditions hold" rules, so a method appears only where you allow it
+* A surcharge or a discount on a payment method, such as a card fee or a bank transfer discount, optionally limited to particular roles
 * The same conditions for shipping methods
+* Scheduled start and end dates
 
 Pro reads the same settings, so your existing role rules carry over when you upgrade. The free plugin works on its own and does not require Pro.
 
-= Part of the WMGRs B2B range =
+= Part of the B2B Managers range =
 
-This plugin is part of the free WMGRs range of B2B and wholesale tools for WooCommerce. Each plugin works on its own and they work well together:
+This plugin is part of a free range of B2B and wholesale tools for WooCommerce by B2B Managers. Each plugin works on its own and they work well together:
 
-* [WMGRs Role Based Pricing for WooCommerce](https://wordpress.org/plugins/wmgrs-role-based-pricing-for-woocommerce/) — wholesale and trade prices per user role.
-* [WMGRs Tiered Pricing for WooCommerce](https://wordpress.org/plugins/wmgrs-tiered-pricing-for-woocommerce/) — quantity-based bulk discounts.
-* [WMGRs Catalog Access Rules for WooCommerce](https://wordpress.org/plugins/wmgrs-catalog-access-rules-for-woocommerce/) — hide products or categories from guests or selected roles.
-* [WMGRs Minimum Order Quantity & Amount for WooCommerce](https://wordpress.org/plugins/wmgrs-minimum-order-quantity-amount-for-woocommerce/) — minimum quantities, pack sizes and a minimum order amount.
-* [WMGRs Request a Quote for WooCommerce](https://wordpress.org/plugins/wmgrs-request-a-quote-for-woocommerce/) — let customers request a quote instead of checking out.
-* [WMGRs Tax and VAT Exempt for WooCommerce](https://wordpress.org/plugins/wmgrs-tax-and-vat-exempt-for-woocommerce/) — VAT number field and tax-exempt customers.
-* [WMGRs Registration Form & Account Approval for WooCommerce](https://wordpress.org/plugins/wmgrs-registration-form-account-approval-for-woocommerce/) — custom registration fields and manual approval of new customer accounts.
-* [Hide Price and Add to Cart for WooCommerce](https://wordpress.org/plugins/hide-price-and-add-to-cart-for-woocommerce/) — hide prices and the Add to Cart button from guests or roles.
+* [Role Based Pricing for WooCommerce](https://wordpress.org/plugins/wmgrs-role-based-pricing-for-woocommerce/) — wholesale and trade prices by user role.
+* [Tiered Pricing for WooCommerce](https://wordpress.org/plugins/wmgrs-tiered-pricing-for-woocommerce/) — quantity-based bulk discounts with a pricing table.
+* [Hide Price and Add to Cart for WooCommerce](https://wordpress.org/plugins/hide-price-and-add-to-cart-for-woocommerce/) — hide prices and the Add to Cart button by role, user, product or category.
+* [Quick Order Form for WooCommerce](https://wordpress.org/plugins/quick-order-form-for-woocommerce/) — a one-page bulk order form for repeat buyers.
+* [Catalog Access Rules for WooCommerce](https://wordpress.org/plugins/wmgrs-catalog-access-rules-for-woocommerce/) — hide products or categories from guests or selected roles.
+* [Minimum Order Quantity & Amount for WooCommerce](https://wordpress.org/plugins/wmgrs-minimum-order-quantity-amount-for-woocommerce/) — minimum quantities, pack sizes and a minimum order amount.
+* [Request a Quote for WooCommerce](https://wordpress.org/plugins/wmgrs-request-a-quote-for-woocommerce/) — let customers request a quote instead of checking out.
+* [Registration Form & Account Approval for WooCommerce](https://wordpress.org/plugins/wmgrs-registration-form-account-approval-for-woocommerce/) — custom registration fields and manual approval of new customer accounts.
+* [Tax and VAT Exempt for WooCommerce](https://wordpress.org/plugins/wmgrs-tax-and-vat-exempt-for-woocommerce/) — VAT number field and tax-exempt customers.
 
 = Documentation and support =
 
-Documentation, setup guides and the full WooManagers extension catalog are on [woomanagers.com](https://woomanagers.com/). For questions about this plugin, visit the [plugin page](https://woomanagers.com/extensions/payment-shipping-methods-by-role-for-woocommerce/) or use the wordpress.org support forum.
+Documentation, setup guides and the full B2B Managers extension catalog are on [b2bmanagers.com](https://b2bmanagers.com/). For questions about this plugin, visit the [plugin page](https://b2bmanagers.com/extensions/payment-shipping-methods-by-role-for-woocommerce/) or use the wordpress.org support forum.
 
 == Installation ==
 
-1. In your WordPress admin, go to **Plugins → Add New**, search for "WMGRs Hide Payment & Shipping Methods" and click **Install Now**. You can also upload the plugin folder to `/wp-content/plugins/`.
+1. In your WordPress admin, go to **Plugins → Add New**, search for "B2BM Hide Payment & Shipping Methods" and click **Install Now**. You can also upload the plugin folder to `/wp-content/plugins/`.
 2. Activate the plugin through the **Plugins** screen. WooCommerce must be installed and active.
 3. Make sure the payment methods you want to control are enabled under **WooCommerce → Settings → Payments**, and that your shipping zones and methods are set up under **WooCommerce → Settings → Shipping**.
 4. Go to **WooCommerce → Payment & Shipping by Role**.
@@ -144,17 +147,23 @@ Yes. The rules only apply on the storefront. In the WordPress admin every enable
 = How can I test what a customer with a certain role sees? =
 Log in with a test account that has that role, or open your store in a private browser window to see what guests see. As an administrator you see the checkout for the Administrator role.
 
+= Do new rules apply to customers who already have a cart? =
+Yes. Payment methods are checked every time the checkout loads, and saving the settings tells WooCommerce to work out shipping rates again, so customers see the new rules on their next page load. Shipping rates are also worked out again when a customer's role changes, for example when you approve them as a wholesale customer.
+
 = Will new payment or shipping methods be hidden automatically? =
 No. A newly added method is visible to everyone until you select roles for it on the settings screen.
 
 = Does the plugin change prices or add fees? =
-No. It only shows or hides payment and shipping methods. Payment method surcharges and discounts are available in [Payment & Shipping by Role Pro](https://woomanagers.com/extensions/payment-shipping-by-role-pro-for-woocommerce/).
+No. It only shows or hides payment and shipping methods. Payment method surcharges and discounts are available in [Payment & Shipping by Role Pro](https://b2bmanagers.com/extensions/payment-shipping-by-role-pro-for-woocommerce/).
+
+= Is there a Pro version? =
+Yes. [Payment & Shipping by Role Pro for WooCommerce](https://b2bmanagers.com/extensions/payment-shipping-by-role-pro-for-woocommerce/) adds conditions on cart value, country and basket contents, rules for named customers, "show only here" rules, payment surcharges and discounts, and scheduled rules. Everything described on this page is included in the free plugin.
 
 = Is it compatible with HPOS? =
 Yes. The plugin does not read or write order data and declares compatibility with WooCommerce High-Performance Order Storage.
 
 = What happens to my settings if I delete the plugin? =
-Deleting the plugin from the Plugins screen removes its single option (wmpsr_settings) from the database. Deactivating the plugin keeps your settings.
+Deleting the plugin from the Plugins screen removes its single option (wmpsr_settings) from the database. If Payment & Shipping by Role Pro or the B2B Managers Suite is installed, the option is kept because they use it. Deactivating the plugin keeps your settings.
 
 == Screenshots ==
 
@@ -164,6 +173,13 @@ Deleting the plugin from the Plugins screen removes its single option (wmpsr_set
 
 == Changelog ==
 
+= 1.0.1 =
+* Brand: WooManagers is now B2B Managers. The plugin is now called "B2BM Hide Payment & Shipping Methods by User Role for WooCommerce", and the author name and links point to b2bmanagers.com. Your settings are unchanged.
+* Fix: shipping rules now apply straight away to customers who already have a cart. Before, WooCommerce kept showing the shipping rates it had already worked out until the cart or address changed.
+* Fix: shipping rates are worked out again when a customer's role changes, so a newly approved wholesale customer sees the wholesale shipping options at once.
+* Tweak: uninstalling keeps your settings while Payment & Shipping by Role Pro or the B2B Managers Suite is installed, because they share them.
+* Compatibility: tested with WooCommerce 11.2.
+
 = 1.0.0 =
 * Initial release.
 * Hide payment methods by user role or for guests.
@@ -171,6 +187,9 @@ Deleting the plugin from the Plugins screen removes its single option (wmpsr_set
 * Compatible with the classic checkout, the block-based Cart & Checkout and HPOS.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Shipping rules now apply immediately to open carts and after a customer's role changes. Also rebrands to B2B Managers.
 
 = 1.0.0 =
 Initial release.

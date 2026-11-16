@@ -1,18 +1,18 @@
 <?php
 /**
- * Plugin Name: WMGRs Hide Payment & Shipping Methods by User Role for WooCommerce
- * Plugin URI: https://woomanagers.com/extensions/payment-shipping-methods-by-role-for-woocommerce/
+ * Plugin Name: B2BM Hide Payment & Shipping Methods by User Role for WooCommerce
+ * Plugin URI: https://b2bmanagers.com/extensions/payment-shipping-methods-by-role-for-woocommerce/
  * Description: Hide or disable payment methods and shipping methods by user role (and for guests). Let wholesale customers pay by bank transfer while retail pays by card, and give each group its own shipping options.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 5.6
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
  * WC requires at least: 4.0
- * WC tested up to: 11.1
- * Author: WooManagers (WMGRs)
- * Author URI: https://woomanagers.com/
+ * WC tested up to: 11.2
+ * Author: B2B Managers
+ * Author URI: https://b2bmanagers.com/
  * License: GPL-2.0+
- * License URI: http://www.gnu.org/licenses/gpl-2.0.txt
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain: hide-payment-and-shipping-methods-for-woocommerce
  * Domain Path: /languages/
  */
@@ -20,7 +20,7 @@
 defined( 'ABSPATH' ) || exit;
 
 if ( ! defined( 'WMPSR_VERSION' ) ) {
-	define( 'WMPSR_VERSION', '1.0.0' );
+	define( 'WMPSR_VERSION', '1.0.1' );
 }
 
 if ( ! defined( 'WMPSR_PLUGIN_DIR' ) ) {
@@ -48,7 +48,7 @@ add_action( 'plugins_loaded', function () {
 				return;
 			}
 			echo '<div class="notice notice-error"><p>';
-			esc_html_e( 'WMGRs Hide Payment & Shipping Methods by User Role for WooCommerce requires WooCommerce to be installed and active.', 'hide-payment-and-shipping-methods-for-woocommerce' );
+			esc_html_e( 'B2BM Hide Payment & Shipping Methods by User Role for WooCommerce requires WooCommerce to be installed and active.', 'hide-payment-and-shipping-methods-for-woocommerce' );
 			echo '</p></div>';
 		} );
 		return;
