@@ -40,7 +40,7 @@ class WMPSR_Admin {
 		$select_size        = min( max( count( $roles ), 4 ), 10 );
 		?>
 		<div class="wrap">
-			<h1><?php esc_html_e( 'B2BM Hide Payment & Shipping Methods by User Role', 'hide-payment-and-shipping-methods-for-woocommerce' ); ?></h1>
+			<h1><?php esc_html_e( 'Hide Payment & Shipping Methods by User Role', 'hide-payment-and-shipping-methods-for-woocommerce' ); ?></h1>
 
 			<?php if ( isset( $_GET['saved'] ) ) : // phpcs:ignore WordPress.Security.NonceVerification ?>
 				<div class="notice notice-success is-dismissible"><p><?php esc_html_e( 'Settings saved.', 'hide-payment-and-shipping-methods-for-woocommerce' ); ?></p></div>

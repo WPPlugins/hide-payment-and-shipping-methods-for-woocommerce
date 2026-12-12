@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name: B2BM Hide Payment & Shipping Methods by User Role for WooCommerce
+ * Plugin Name: Hide Payment & Shipping Methods by User Role for WooCommerce by B2BM
  * Plugin URI: https://b2bmanagers.com/extensions/payment-shipping-methods-by-role-for-woocommerce/
  * Description: Hide or disable payment methods and shipping methods by user role (and for guests). Let wholesale customers pay by bank transfer while retail pays by card, and give each group its own shipping options.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Requires at least: 5.6
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
@@ -20,7 +20,7 @@
 defined( 'ABSPATH' ) || exit;
 
 if ( ! defined( 'WMPSR_VERSION' ) ) {
-	define( 'WMPSR_VERSION', '1.0.1' );
+	define( 'WMPSR_VERSION', '1.0.2' );
 }
 
 if ( ! defined( 'WMPSR_PLUGIN_DIR' ) ) {
@@ -48,7 +48,7 @@ add_action( 'plugins_loaded', function () {
 				return;
 			}
 			echo '<div class="notice notice-error"><p>';
-			esc_html_e( 'B2BM Hide Payment & Shipping Methods by User Role for WooCommerce requires WooCommerce to be installed and active.', 'hide-payment-and-shipping-methods-for-woocommerce' );
+			esc_html_e( 'Hide Payment & Shipping Methods by User Role for WooCommerce requires WooCommerce to be installed and active.', 'hide-payment-and-shipping-methods-for-woocommerce' );
 			echo '</p></div>';
 		} );
 		return;
